@@ -1,0 +1,6 @@
+{
+  "name": "Elementa — Physics & Chemistry Sandbox",
+  "description": "Interactive multi-phase physics and chemistry sandbox featuring realistic fluid dynamics, vector gravitational fields, all 118 periodic table elements, real-time analytics, and CSV/JSON experiment logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
